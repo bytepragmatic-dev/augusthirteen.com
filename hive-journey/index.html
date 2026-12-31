@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hive Journey, a honeycomb puzzle game</title>
+<meta name="description" content="Place the bees, pour the honey and bring the bloom back. Play the Hive Journey demo in your browser.">
+<link rel="canonical" href="https://augusthirteen.com/hive-journey/">
+<meta name="theme-color" content="#14100A">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/icon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AugusThirteen">
+<meta property="og:title" content="Hive Journey, a honeycomb puzzle game">
+<meta property="og:description" content="Place the bees, pour the honey and bring the bloom back. Play the Hive Journey demo in your browser.">
+<meta property="og:url" content="https://augusthirteen.com/hive-journey/">
+<meta property="og:image" content="https://augusthirteen.com/assets/share-hive-journey.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:'Barlow Semi Condensed';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/barlow-semi-condensed-6_B2sl.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-Ia1ZL7.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-Ia1ZL7.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:800;font-style:normal;font-display:swap;src:url(../assets/fonts/inter-Ia1ZL7.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/manrope-ggexSg.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/manrope-ggexSg.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;font-display:swap;src:url(../assets/fonts/manrope-ggexSg.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:800;font-style:normal;font-display:swap;src:url(../assets/fonts/outfit-O4a0Ew.woff2) format('woff2')}
+@font-face{font-family:'Teko';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/teko-IS11zM.woff2) format('woff2')}
+body{margin:0;background:#14100A}
+a{color:#FFB627}a:hover{color:#FFD27A}
+a:focus-visible,input:focus-visible{outline:3px solid #3FA9F5;outline-offset:4px;border-radius:6px}
+@keyframes hover{from{transform:translateY(-10px) rotate(-2deg)}to{transform:translateY(10px) rotate(2deg)}}
+.fly{animation:hover 3.6s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){.fly{animation:none}}
+@container (max-width: 1040px){
+.hero{display:flex!important;flex-direction:column;align-items:flex-start!important;gap:20px!important;padding-top:12px!important}
+.herocopy{display:contents!important}
+.heropic{order:1;align-self:center;width:clamp(240px,50cqw,440px)!important;margin-top:12px!important}
+.herocta{order:2}
+.heroart{width:50%!important}
+.herotext>div{max-width:440px}
+}
+.copy{font:inherit;font-weight:600;color:#C9B99C;background:none;border:1px solid #5A4E39;border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+.copy:hover{color:#FFF4E0;border-color:#C9B99C}
+.copy:focus-visible{outline:3px solid #3FA9F5;outline-offset:3px}
+@container (max-width: 700px){
+.heroart{width:100%!important;height:470px!important;object-position:50% 34%!important;-webkit-mask-image:linear-gradient(#000 62%,transparent)!important;mask-image:linear-gradient(#000 62%,transparent)!important}
+.herotext{padding-top:350px!important}
+.swipe{grid-auto-flow:column;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -21px;padding:0 21px 12px;scroll-padding:0 21px}
+.swipe>*{scroll-snap-align:start}
+.worlds{grid-template-columns:none!important;grid-auto-columns:80%}
+.bees{grid-template-columns:none!important;grid-template-rows:repeat(2,auto);grid-auto-columns:29%}
+}
+</style>
+</head>
+<body>
+<div style="container-type: inline-size; width: 100%; background: #FFFDF6; color: #1C1408; font-family: Inter, Arial, sans-serif; overflow: hidden">
+<div style="position: relative; background: #140D06; color: #FFF4DA; overflow: hidden">
+<img class="heroart" src="../assets/bloom.webp" alt="B-01, a crowned robot bee, pours honey beside a hive while flowers open around it" style="position: absolute; right: 0; top: 0; width: 62%; min-width: 340px; height: 100%; object-fit: cover; object-position: 50% 42%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 42%); mask-image: linear-gradient(90deg, transparent 0, #000 42%)">
+<header style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: 24px">
+<a href="../" style="display: flex; align-items: center; gap: 14px; min-height: 48px; text-decoration: none; color: #FFF4E0; font-family: Teko, 'Arial Narrow', sans-serif; font-weight: 600; font-size: 32px; line-height: 1"><img src="../assets/logo.svg" alt="" style="width: 54px; height: 54px; display: block; flex: none"><span style="padding-top: 0.12em">Augus<span style="color: #FFB627">T</span>hirteen</span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 28px"><a href="../" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFF4E0; text-decoration: none; font-size: 17px; font-weight: 600">All games</a></nav>
+</header>
+<section class="herotext" style="position: relative; padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: clamp(300px, 11cqw, 170px); padding-bottom: clamp(56px, 11cqw, 170px); display: flex; flex-direction: column; align-items: flex-start; gap: 26px">
+<h1 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(64px, 9.6cqw, 140px); line-height: 0.92; letter-spacing: -0.03em">Hive<br>Journey</h1>
+<p style="margin: 0; max-width: 21em; font-size: clamp(20px, 1.8cqw, 25px); line-height: 1.45; font-weight: 600; text-wrap: pretty">The wild bees vanished, and the fields went quiet. Place the bees, pour the honey and bring the bloom back.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px"><a href="#demo" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; box-sizing: border-box; padding: 0 28px; border-radius: 16px; background: #F5B21B; color: #1C1408; font-weight: 800; font-size: 18px; text-decoration: none">Play the demo</a><span style="font-size: 17px; font-weight: 600">Coming to Android first, iPhone later</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 8px; background: rgba(20,13,6,0.72); color: #CDBD9B; font-size: 15px; line-height: 1.3; font-weight: 600; cursor: default"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><circle cx="8" cy="8" r="6.4"></circle><path d="M8 4.6V8L10.3 9.4"></path></svg>Google Play: coming soon</span><span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 8px; background: rgba(20,13,6,0.72); color: #CDBD9B; font-size: 15px; line-height: 1.3; font-weight: 600; cursor: default"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><circle cx="8" cy="8" r="6.4"></circle><path d="M8 4.6V8L10.3 9.4"></path></svg>App Store: coming soon</span></div>
+</section>
+</div>
+<section style="padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: clamp(64px, 8cqw, 120px); padding-bottom: clamp(64px, 8cqw, 120px); display: flex; flex-direction: column; gap: clamp(48px, 6cqw, 88px)">
+<h2 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(38px, 4.6cqw, 66px); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance; max-width: 14em">Two puzzles share one hive</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: center">
+<div style="background: #F5B21B; border-radius: 36px; height: clamp(420px, 44cqw, 600px); overflow: hidden; display: flex; justify-content: center; padding-top: 48px; box-sizing: border-box; flex: 1 1 min(400px, 100%)"><div style="width: clamp(250px, 26cqw, 340px); flex: none; border: 8px solid #0B0703; border-radius: 40px; overflow: hidden; background: #140D06; box-shadow: 0 30px 60px rgba(20,13,6,0.35); height: max-content"><img src="../assets/pour.webp" alt="A Pour level with three funnels, a honeycomb and two jars" style="display: block; width: 100%; height: auto"></div></div><div style="flex: 1 1 min(400px, 100%); display: flex; flex-direction: column; gap: 20px"><h3 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(48px, 5.6cqw, 80px); line-height: 1; letter-spacing: -0.02em">Pour</h3><p style="margin: 0; font-size: 22px; line-height: 1.45; font-weight: 600; text-wrap: pretty">Turn the honeycomb cells to open a path, then let the honey fall into the matching jars.</p><ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; font-size: 18px; line-height: 1.5; color: #5E5237"><li>Tap a cell to switch the side its honey leaves by.</li><li>Plan first. A pour that spills or spoils costs a heart.</li><li>Every 15th level is a boss against a 60-second clock.</li></ul></div>
+</div>
+<div style="display: flex; flex-wrap: wrap-reverse; gap: 40px 72px; align-items: center">
+<div style="flex: 1 1 min(400px, 100%); display: flex; flex-direction: column; gap: 20px"><h3 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(48px, 5.6cqw, 80px); line-height: 1; letter-spacing: -0.02em">Seek</h3><p style="margin: 0; font-size: 22px; line-height: 1.45; font-weight: 600; text-wrap: pretty">Place bees on the comb so that every number equals the total of the bees touching it.</p><ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; font-size: 18px; line-height: 1.5; color: #5E5237"><li>The tray holds the exact bees you need, so what is left is a clue.</li><li>A bee in the wrong place flies back and costs a heart.</li><li>No guessing: each board can be solved by thinking it through.</li></ul></div><div style="background: #9ADBC8; border-radius: 36px; height: clamp(420px, 44cqw, 600px); overflow: hidden; display: flex; justify-content: center; padding-top: 48px; box-sizing: border-box; flex: 1 1 min(400px, 100%)"><div style="width: clamp(250px, 26cqw, 340px); flex: none; border: 8px solid #0B0703; border-radius: 40px; overflow: hidden; background: #140D06; box-shadow: 0 30px 60px rgba(20,13,6,0.35); height: max-content"><img loading="lazy" src="../assets/seek.webp" alt="A large Seek board with numbered cells and a tray of bees" style="display: block; width: 100%; height: auto"></div></div>
+</div>
+</section>
+<section style="background: #140D06; color: #FFF4DA; padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: clamp(64px, 8cqw, 120px); padding-bottom: clamp(64px, 8cqw, 120px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 48px 88px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(38px, 4.6cqw, 66px); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance">The Silent Bloom</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #EADDBF; text-wrap: pretty">Years after the wild bees disappeared, the world’s meadows have faded to dry, dusty amber. In a workshop, a lone beekeeper builds B-01: a crowned, solar-powered robot bee that carries the memory of every lost species.</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #EADDBF; text-wrap: pretty">Each hive you wake brings grass, blossoms and colour back to the fields behind you.</p>
+<img loading="lazy" src="../assets/workshop.webp" alt="B-01 wakes on a workbench, sending a spark into a honey cell" style="display: block; width: 100%; max-width: 520px; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 48%; border-radius: 24px; margin-top: 10px">
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px; width: 100%; max-width: 560px; justify-self: center">
+<div style="position: relative; width: 100%; aspect-ratio: 3 / 4; border-radius: 28px; overflow: hidden">
+<img src="../assets/bloom.webp" alt="The meadow in bloom, with B-01 pouring honey" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<img loading="lazy" src="../assets/silent.webp" alt="The same land before: drooping sunflowers and an empty hive" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(0 0 0 50%)" id="silent">
+<div id="edge" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 50%; width: 4px; margin-left: -2px; background: #FFF4DA"></div>
+</div>
+<label for="bloom" style="font-size: 18px; font-weight: 800">Slide to bring the bloom back</label>
+<input id="bloom" type="range" min="0" max="100" value="50" style="width: 100%; height: 44px; margin: -12px 0 0; accent-color: #F5B21B; cursor: pointer">
+</div>
+</section>
+<section style="padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: clamp(64px, 8cqw, 120px); padding-bottom: clamp(64px, 8cqw, 120px); display: flex; flex-direction: column; gap: 44px">
+<h2 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(38px, 4.6cqw, 66px); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance; max-width: 15em">Every world teaches one new trick</h2>
+<div class="swipe worlds" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 24px">
+<article style="background: #FDEBC2; color: #1C1408; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column"><img loading="lazy" src="../assets/world1.webp" alt="The Meadow map" style="display: block; width: 124%; max-width: none; height: 280px; object-fit: cover; object-position: 50% 46%"><div style="padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.1">Meadow</h3><p style="margin: 0; font-size: 16px; font-weight: 800; color: #7A5200">Levels 1–15 · Routing</p><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #3B2F18">Turn each cell so every colour finds its own jar.</p></div></article>
+<article style="background: #D3E8D3; color: #1C1408; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column"><img loading="lazy" src="../assets/world2.webp" alt="The Clover map" style="display: block; width: 124%; max-width: none; height: 280px; object-fit: cover; object-position: 50% 46%"><div style="padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.1">Clover</h3><p style="margin: 0; font-size: 16px; font-weight: 800; color: #2B6434">Levels 16–30 · Colour mixing</p><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #3B2F18">Two honeys that meet blend into a new colour.</p></div></article>
+<article style="background: #F8D5CB; color: #1C1408; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column"><img loading="lazy" src="../assets/world3.webp" alt="The Orchard map" style="display: block; width: 124%; max-width: none; height: 280px; object-fit: cover; object-position: 50% 46%"><div style="padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.1">Orchard</h3><p style="margin: 0; font-size: 16px; font-weight: 800; color: #97341F">Levels 31–45 · Sealed honey</p><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #3B2F18">Melt the old wax seals and use what is inside.</p></div></article>
+<article style="background: #E4DAF5; color: #1C1408; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column"><img loading="lazy" src="../assets/world4.webp" alt="The Wildflower map" style="display: block; width: 124%; max-width: none; height: 280px; object-fit: cover; object-position: 50% 46%"><div style="padding: 24px 24px 30px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: 30px; line-height: 1.1">Wildflower</h3><p style="margin: 0; font-size: 16px; font-weight: 800; color: #5B3FB0">Levels 46–60 · Splitter combs</p><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #3B2F18">One stream becomes two, and fills two jars.</p></div></article>
+</div>
+</section>
+<section style="background: #EDEFDF; padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: clamp(64px, 8cqw, 120px); padding-bottom: clamp(64px, 8cqw, 120px); display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px"><h2 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(38px, 4.6cqw, 66px); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance; max-width: 9em">Twenty bees to bring back</h2><p style="margin: 0; max-width: 27em; font-size: 19px; line-height: 1.55; color: #5E5237; text-wrap: pretty">Rebuild them with the wax you earn. Fifteen are drawn after real species, and five exist only here. They change how your hive looks, never how a puzzle plays.</p></div>
+<div class="swipe bees" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(108px, 28%), 1fr)); gap: 32px 20px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #F8D08A; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-meadow.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Meadow Honeybee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #F2C795; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-bumble.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Garden Bumblebee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #95A6E0; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-mason.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Clover Mason Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #B4E0AE; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-sunbeam.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Sunbeam Sweat Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #FBE08F; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-dandelion.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Dandelion Miner</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #A3DDF2; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-blueband.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Blue-Banded Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #8FD3BE; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-orchid.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Orchid Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #CBBDF7; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-lavender.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Lavender Leafcutter</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #E2CB9A; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-scout.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Long-Horned Scout</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #F2AE8C; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-artisan.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Wool Carder Artisan</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #B5A8E6; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-carpenter.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Violet Carpenter Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #F8C3DA; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-sakura.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Sakura Mason Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #F2CB7E; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-amber.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Amber Stingless Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #E283A8; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-cuckoo.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Cuckoo Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #D9BB78; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-empress.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Royal Empress Queen</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #FCE492; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-golden.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Golden Mason Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #BDB08A; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-clockwork.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Clockwork Wax Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #B5DDF0; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-sprite.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Pollen Sprite Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #CFEBF8; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-crystal.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Crystal Chamber Bee</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center"><div style="width: 100%; max-width: 156px; aspect-ratio: 0.88 / 1; background: #CBBDF7; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); display: flex; align-items: center; justify-content: center"><img loading="lazy" src="../assets/bee-sovereign.webp" alt="" style="width: 82%; height: auto; display: block"></div><span style="font-size: 16px; line-height: 1.3; font-weight: 600">Sovereign Queen</span></div>
+</div>
+</section>
+<section id="demo" style="background: #F5B21B; padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: clamp(64px, 7cqw, 104px); padding-bottom: clamp(64px, 7cqw, 104px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 48px 72px; align-items: center">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
+<h2 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(38px, 4.6cqw, 66px); line-height: 1.04; letter-spacing: -0.02em; text-wrap: balance; font-size: clamp(48px, 6.4cqw, 92px)">Play the demo here</h2>
+<p style="margin: 0; max-width: 28em; font-size: 20px; line-height: 1.55; text-wrap: pretty">It runs in your browser with no account and no download. Your progress stays on your own device.</p>
+<ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; font-size: 18px; line-height: 1.5; font-weight: 600"><li>The flower map, with Pour levels and timed bosses</li><li>The Seek levels</li><li>Daily puzzles and royal chambers</li><li>The bee collection</li></ul>
+<p style="margin: 0; max-width: 32em; font-size: 17px; line-height: 1.55">The demo is a little behind the full game: sealed honey and splitter combs aren’t in it yet.</p>
+<h3 style="margin: 12px 0 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: 28px; line-height: 1.15">Get the full game</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 8px; background: rgba(28,20,8,0.09); color: #59400F; font-size: 15px; line-height: 1.3; font-weight: 600; cursor: default"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><circle cx="8" cy="8" r="6.4"></circle><path d="M8 4.6V8L10.3 9.4"></path></svg>Google Play: coming soon</span><span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 8px; background: rgba(28,20,8,0.09); color: #59400F; font-size: 15px; line-height: 1.3; font-weight: 600; cursor: default"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><circle cx="8" cy="8" r="6.4"></circle><path d="M8 4.6V8L10.3 9.4"></path></svg>App Store: coming soon</span></div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 24px">
+<div style="position: relative"><div style="width: min(330px, 78cqw); flex: none; border: 8px solid #0B0703; border-radius: 40px; overflow: hidden; background: #140D06; box-shadow: 0 30px 60px rgba(20,13,6,0.35); "><img loading="lazy" src="../assets/splash.webp" alt="The Hive Journey title screen" style="display: block; width: 100%; height: auto"></div>
+<div style="position: absolute; left: 8px; right: 8px; bottom: 8px; height: 200px; border-radius: 0 0 32px 32px; background: #140D06; display: flex; align-items: center; justify-content: center"><a href="../hive-journey/play/" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; box-sizing: border-box; padding: 0 28px; border-radius: 16px; background: #F5B21B; color: #1C1408; font-weight: 800; font-size: 18px; text-decoration: none">Start playing</a></div></div>
+</div>
+</section>
+<footer id="contact" style="background: #14100A; color: #FFF4E0; padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: 72px; padding-bottom: 56px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px; font-family: Manrope, Arial, sans-serif">
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><a href="../" style="display: flex; align-items: center; gap: 14px; min-height: 48px; text-decoration: none; color: #FFF4E0; font-family: Teko, 'Arial Narrow', sans-serif; font-weight: 600; font-size: 44px; line-height: 1"><img src="../assets/logo.svg" alt="" style="width: 76px; height: 76px; display: block; flex: none"><span style="padding-top: 0.12em">Augus<span style="color: #FFB627">T</span>hirteen</span></a><p style="margin: 0; font-family: 'Barlow Semi Condensed', Arial, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.2; letter-spacing: 0.15em; color: #C9B99C">ENGINEERED TO PLAY.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px; font-size: 17px"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px"><a href="mailto:games@augusthirteen.com" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">games@augusthirteen.com</a><button type="button" class="copy" title="Copy email address"><span aria-live="polite">Copy email</span></button></div><a href="../hive-journey/support/" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">Hive Journey support</a><a href="../hive-journey/privacy/" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">Hive Journey privacy policy</a><span style="color: #C9B99C; line-height: 1.5">© 2026 AugusThirteen</span></div>
+</footer>
+</div>
+<script>
+const bloom = document.getElementById('bloom');
+function showBloom() {
+  document.getElementById('silent').style.clipPath = 'inset(0 0 0 ' + bloom.value + '%)';
+  document.getElementById('edge').style.left = bloom.value + '%';
+}
+bloom.addEventListener('input', showBloom);
+showBloom();
+const copyButton = document.querySelector('.copy');
+const copyLabel = copyButton.querySelector('span');
+const EMAIL = 'games@augusthirteen.com';
+function copyDone(ok) {
+  copyLabel.textContent = ok ? 'Email copied' : 'Could not copy';
+  setTimeout(() => { copyLabel.textContent = 'Copy email'; }, 2500);
+}
+function copyWithSelection() {
+  const area = document.createElement('textarea');
+  area.value = EMAIL;
+  document.body.appendChild(area);
+  area.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) {}
+  area.remove();
+  copyDone(ok);
+}
+copyButton.addEventListener('click', () => {
+  if (navigator.clipboard) navigator.clipboard.writeText(EMAIL).then(() => copyDone(true), copyWithSelection);
+  else copyWithSelection();
+});
+</script>
+</body>
+</html>

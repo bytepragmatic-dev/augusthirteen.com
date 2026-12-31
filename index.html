@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AugusThirteen games</title>
+<meta name="description" content="AugusThirteen is a small, independent game studio. Meet Hive Journey and play the demo in your browser.">
+<link rel="canonical" href="https://augusthirteen.com/">
+<meta name="theme-color" content="#14100A">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AugusThirteen">
+<meta property="og:title" content="AugusThirteen games">
+<meta property="og:description" content="AugusThirteen is a small, independent game studio. Meet Hive Journey and play the demo in your browser.">
+<meta property="og:url" content="https://augusthirteen.com/">
+<meta property="og:image" content="https://augusthirteen.com/assets/share-home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:'Barlow Semi Condensed';font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/barlow-semi-condensed-6_B2sl.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/manrope-ggexSg.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/manrope-ggexSg.woff2) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:800;font-style:normal;font-display:swap;src:url(assets/fonts/manrope-ggexSg.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:800;font-style:normal;font-display:swap;src:url(assets/fonts/outfit-O4a0Ew.woff2) format('woff2')}
+@font-face{font-family:'Teko';font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/teko-IS11zM.woff2) format('woff2')}
+body{margin:0;background:#14100A}
+a{color:#FFB627}a:hover{color:#FFD27A}
+a:focus-visible,input:focus-visible{outline:3px solid #3FA9F5;outline-offset:4px;border-radius:6px}
+@keyframes hover{from{transform:translateY(-10px) rotate(-2deg)}to{transform:translateY(10px) rotate(2deg)}}
+.fly{animation:hover 3.6s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){.fly{animation:none}}
+@container (max-width: 1040px){
+.hero{display:flex!important;flex-direction:column;align-items:flex-start!important;gap:20px!important;padding-top:12px!important}
+.herocopy{display:contents!important}
+.heropic{order:1;align-self:center;width:clamp(240px,50cqw,440px)!important;margin-top:12px!important}
+.herocta{order:2}
+.heroart{width:50%!important}
+.herotext>div{max-width:440px}
+}
+.copy{font:inherit;font-weight:600;color:#C9B99C;background:none;border:1px solid #5A4E39;border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+.copy:hover{color:#FFF4E0;border-color:#C9B99C}
+.copy:focus-visible{outline:3px solid #3FA9F5;outline-offset:3px}
+@container (max-width: 700px){
+.heroart{width:100%!important;height:470px!important;object-position:50% 34%!important;-webkit-mask-image:linear-gradient(#000 62%,transparent)!important;mask-image:linear-gradient(#000 62%,transparent)!important}
+.herotext{padding-top:350px!important}
+.swipe{grid-auto-flow:column;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -21px;padding:0 21px 12px;scroll-padding:0 21px}
+.swipe>*{scroll-snap-align:start}
+.worlds{grid-template-columns:none!important;grid-auto-columns:80%}
+.bees{grid-template-columns:none!important;grid-template-rows:repeat(2,auto);grid-auto-columns:29%}
+}
+</style>
+</head>
+<body>
+<div style="container-type: inline-size; width: 100%; background: #14100A; color: #FFF4E0; font-family: Manrope, Arial, sans-serif; overflow: hidden">
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: 24px; padding-bottom: 8px">
+<a href="./" style="display: flex; align-items: center; gap: 14px; min-height: 48px; text-decoration: none; color: #FFF4E0; font-family: Teko, 'Arial Narrow', sans-serif; font-weight: 600; font-size: 38px; line-height: 1"><img src="assets/logo.svg" alt="" style="width: 64px; height: 64px; display: block; flex: none"><span style="padding-top: 0.12em">Augus<span style="color: #FFB627">T</span>hirteen</span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 32px"><a href="#games" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFF4E0; text-decoration: none; font-size: 17px; font-weight: 600">Games</a><a href="#soon" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFF4E0; text-decoration: none; font-size: 17px; font-weight: 600">Coming soon</a><a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; color: #FFF4E0; text-decoration: none; font-size: 17px; font-weight: 600">Contact</a></nav>
+</header>
+<section class="hero" style="padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: 24px; padding-bottom: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); align-items: center; gap: 24px 48px">
+<div class="herocopy" style="display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<h1 style="margin: 0; font-family: Teko, 'Arial Narrow', sans-serif; font-weight: 600; font-size: clamp(80px, 10.2cqw, 150px); line-height: 0.82">Engineered to play.</h1>
+<p style="margin: 0; max-width: 30em; font-size: clamp(18px, 1.5cqw, 21px); line-height: 1.55; color: #E5D7BC; text-wrap: pretty">AugusThirteen is a small, independent game studio. Every game gets its own page here, and you can try the demo right in your browser.</p>
+<div class="herocta"><a href="hive-journey/" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; box-sizing: border-box; padding: 0 28px; border-radius: 16px; background: #FFB627; color: #1C1408; font-weight: 800; font-size: 18px; text-decoration: none">Meet Hive Journey</a></div>
+</div>
+<div class="heropic" style="position: relative; width: 100%; max-width: 600px; margin-top: clamp(28px, 4cqw, 56px); aspect-ratio: 1 / 1; justify-self: center">
+<img src="assets/logo.svg" alt="The AugusThirteen logo: a moon joystick is the 1 and a game controller on its side is the 3" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<div class="fly" style="position: absolute; left: 50%; top: -4%; width: 34%"><img src="assets/robot-bee.webp" alt="B-01, the crowned robot bee from Hive Journey, flying above the controller" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 18px rgba(80,40,0,0.45))"></div>
+</div>
+</section>
+<section id="games" style="background: #FFB627; color: #1C1408; padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 24px 64px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 22px; padding: clamp(56px, 7cqw, 104px) 0 clamp(24px, 7cqw, 104px)">
+<p style="margin: 0; font-size: 18px; font-weight: 800">Play the demo now</p>
+<h2 style="margin: 0; font-family: Outfit, 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(56px, 7.4cqw, 108px); line-height: 0.95; letter-spacing: -0.02em">Hive Journey</h2>
+<p style="margin: 0; max-width: 27em; font-size: clamp(18px, 1.5cqw, 21px); line-height: 1.55; text-wrap: pretty">A calm honeycomb puzzle game where a robot bee wakes sleeping hives and brings colour back to the fields. Place the bees. Pour the honey.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="hive-journey/" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; box-sizing: border-box; padding: 0 28px; border-radius: 16px; background: #1C1408; color: #FFF4E0; font-weight: 800; font-size: 18px; text-decoration: none">See the game</a><a href="hive-journey/play/" style="display: inline-flex; align-items: center; justify-content: center; min-height: 56px; box-sizing: border-box; padding: 0 28px; border-radius: 16px; background: #FFF4DA; color: #1C1408; font-weight: 800; font-size: 18px; text-decoration: none">Play the demo</a></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 8px; background: rgba(28,20,8,0.09); color: #59400F; font-size: 15px; line-height: 1.3; font-weight: 600; cursor: default"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><circle cx="8" cy="8" r="6.4"></circle><path d="M8 4.6V8L10.3 9.4"></path></svg>Google Play: coming soon</span><span style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 8px; background: rgba(28,20,8,0.09); color: #59400F; font-size: 15px; line-height: 1.3; font-weight: 600; cursor: default"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display: block; flex: none"><circle cx="8" cy="8" r="6.4"></circle><path d="M8 4.6V8L10.3 9.4"></path></svg>App Store: coming soon</span></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; font-weight: 600">Coming to Android first, iPhone later.</p>
+</div>
+<div style="align-self: end; height: clamp(400px, 42cqw, 600px); overflow-x: visible; overflow-y: clip; display: flex; justify-content: center; align-items: flex-start; gap: clamp(12px, 2cqw, 28px); padding-top: 64px">
+<div style="width: clamp(150px, 18cqw, 262px); flex: none; border: 8px solid #0B0703; border-radius: 40px; overflow: hidden; background: #140D06; box-shadow: 0 30px 60px rgba(20,13,6,0.35); margin-top: 72px"><img src="assets/map.webp" alt="The Wildflower map in Hive Journey, with B-01 at level 50" style="display: block; width: 100%; height: auto"></div>
+<div style="width: clamp(150px, 18cqw, 262px); flex: none; border: 8px solid #0B0703; border-radius: 40px; overflow: hidden; background: #140D06; box-shadow: 0 30px 60px rgba(20,13,6,0.35); "><img src="assets/pour.webp" alt="A Pour level: funnels above a honeycomb, with two jars to fill" style="display: block; width: 100%; height: auto"></div>
+</div>
+</section>
+<section id="soon" style="padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: clamp(64px, 7cqw, 104px); padding-bottom: clamp(48px, 5cqw, 72px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 40px"><h2 style="margin: 0; font-family: Teko, 'Arial Narrow', sans-serif; font-weight: 600; font-size: clamp(56px, 6.6cqw, 96px); line-height: 0.9">Coming soon</h2><p style="margin: 0; font-size: 19px; line-height: 1.5; color: #E5D7BC">Two more in the works, under codenames for now.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 40px 32px">
+<article style="display: flex; flex-direction: column; gap: 20px"><img loading="lazy" src="assets/coming-soon-1.webp" alt="A fox, hedgehog, rabbit, crow, crocodile and dog together in a forest clearing" style="display: block; width: 100%; aspect-ratio: 1400 / 920; object-fit: cover; border-radius: 24px"><div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px"><h3 style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 800">Project Thicket</h3><span style="font-size: 14px; line-height: 1.3; font-weight: 600; color: #FFB627; background: rgba(255,182,39,0.13); border-radius: 8px; padding: 5px 10px">In prototype</span></div><p style="margin: 0; font-size: 19px; line-height: 1.5; color: #E5D7BC">One forest, and nobody in it minds their own business.</p></div></article>
+<article style="display: flex; flex-direction: column; gap: 20px"><img loading="lazy" src="assets/coming-soon-2.webp" alt="An armoured biker standing next to a black motorbike on an empty road" style="display: block; width: 100%; aspect-ratio: 1400 / 920; object-fit: cover; border-radius: 24px"><div style="display: flex; flex-direction: column; gap: 6px"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px"><h3 style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 800">Project Kickstand</h3><span style="font-size: 14px; line-height: 1.3; font-weight: 600; color: #FFB627; background: rgba(255,182,39,0.13); border-radius: 8px; padding: 5px 10px">In prototype</span></div><p style="margin: 0; font-size: 19px; line-height: 1.5; color: #E5D7BC">One rider, one bike and an open road.</p></div></article>
+</div>
+</section>
+<footer id="contact" style="background: #14100A; color: #FFF4E0; padding-left: clamp(20px, 5.5cqw, 80px); padding-right: clamp(20px, 5.5cqw, 80px); padding-top: 72px; padding-bottom: 56px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px; font-family: Manrope, Arial, sans-serif">
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><a href="./" style="display: flex; align-items: center; gap: 14px; min-height: 48px; text-decoration: none; color: #FFF4E0; font-family: Teko, 'Arial Narrow', sans-serif; font-weight: 600; font-size: 44px; line-height: 1"><img src="assets/logo.svg" alt="" style="width: 76px; height: 76px; display: block; flex: none"><span style="padding-top: 0.12em">Augus<span style="color: #FFB627">T</span>hirteen</span></a><p style="margin: 0; font-family: 'Barlow Semi Condensed', Arial, sans-serif; font-weight: 600; font-size: 17px; line-height: 1.2; letter-spacing: 0.15em; color: #C9B99C">ENGINEERED TO PLAY.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px; font-size: 17px"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px"><a href="mailto:games@augusthirteen.com" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">games@augusthirteen.com</a><button type="button" class="copy" title="Copy email address"><span aria-live="polite">Copy email</span></button></div><span style="color: #C9B99C; line-height: 1.5">© 2026 AugusThirteen</span></div>
+</footer>
+</div>
+<script>
+const copyButton = document.querySelector('.copy');
+const copyLabel = copyButton.querySelector('span');
+const EMAIL = 'games@augusthirteen.com';
+function copyDone(ok) {
+  copyLabel.textContent = ok ? 'Email copied' : 'Could not copy';
+  setTimeout(() => { copyLabel.textContent = 'Copy email'; }, 2500);
+}
+function copyWithSelection() {
+  const area = document.createElement('textarea');
+  area.value = EMAIL;
+  document.body.appendChild(area);
+  area.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) {}
+  area.remove();
+  copyDone(ok);
+}
+copyButton.addEventListener('click', () => {
+  if (navigator.clipboard) navigator.clipboard.writeText(EMAIL).then(() => copyDone(true), copyWithSelection);
+  else copyWithSelection();
+});
+</script>
+</body>
+</html>
